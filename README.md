@@ -1,8 +1,11 @@
+
 # proc-peek
 
 A fast, cross-platform CLI to inspect and kill processes listening on local TCP ports—showing **port**, **process name**, **PID**, **RAM usage**, and **working directory** in one interactive fuzzy-searchable list.
 
-https://raw.githubusercontent.com/Dhakshin2007/proc_peek/main/assets/Proc_Peek_Demo.mp4
+
+https://github.com/user-attachments/assets/833b4d06-7488-4de5-a1f1-825354d967d8
+
 
 No more remembering `lsof -i :3000` on macOS/Linux or `netstat -ano` + `taskkill` on Windows.
 Why `proc-peek`?
