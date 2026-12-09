@@ -1,0 +1,11 @@
+[package]
+name = "proc-peek"
+version = "0.1.0"
+edition = "2024"
+description = "Interactive CLI to inspect and kill processes listening on local ports"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+dialoguer = { version = "0.12", features = ["fuzzy-select"] }
+listeners = "0.2"
+sysinfo = "0.40"
