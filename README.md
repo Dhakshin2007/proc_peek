@@ -19,8 +19,8 @@ When running multiple local servers (`node`, `python`, `cargo`, `vite`), standar
 Installation
 From Source (Cargo)
 ```bash
-git clone https://github.com/Dhakshin2007/proc-peek.git
-cd proc-peek
+git clone https://github.com/Dhakshin2007/proc_peek.git
+cd <file_name>(proc_peek/proc-peek)
 cargo install --path .
 ```
 Usage
